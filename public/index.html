@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f4ede4" />
+    <title>Coffee League</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main class="page-shell">
+      <header class="hero">
+        <div>
+          <p class="eyebrow">Coffee League / Edition 2026</p>
+          <h1>Pick your <em>perfect cup.</em></h1>
+        </div>
+        <div class="cup-mark" aria-hidden="true">
+          <span class="steam steam-one"></span>
+          <span class="steam steam-two"></span>
+          <span class="cup"></span>
+        </div>
+      </header>
+
+      <section class="leaderboard" aria-labelledby="leaderboard-title">
+        <div class="section-heading">
+          <div>
+            <p class="section-kicker">The tasting board</p>
+            <h2 id="leaderboard-title">Today’s favorites</h2>
+          </div>
+          <p class="live-status"><span></span> Live ranking</p>
+        </div>
+        <div id="coffee-list" class="coffee-list" aria-live="polite">
+          <div class="loading">Preparing the tasting table...</div>
+        </div>
+      </section>
+    </main>
+    <script src="/app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,13 @@
+{
+  "name": "coffee-rating-app",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A SQLite-backed coffee voting application",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
